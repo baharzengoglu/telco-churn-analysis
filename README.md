@@ -1,30 +1,56 @@
 # Telco Customer Churn Analysis
 
-## 📌 Project Overview
-This project analyzes customer churn behavior using the Telco dataset. The goal is to identify key drivers influencing customer attrition and provide business-oriented recommendations.
+## Project Overview
+This project analyzes customer churn behavior to identify key drivers of customer attrition and generate actionable insights to improve retention.
 
-## 📊 Dataset
+## Business Problem 
+Customer churn leads to significant revenue loss in telecom companies.
+This project aims to identify high-risk customer segments and understand the factors driving churn in order to reduce customer loss.
+
+## Dataset
 - 7,032 customers
 - 21 original features
 - Target variable: Churn (Yes/No)
 
-## 🔎 Key Insights
-- Month-to-month customers show significantly higher churn rates.
-- Long-term contracts strongly reduce churn risk.
-- Fiber internet and electronic check payment users show higher churn tendency.
-- Customers with lower tenure are more likely to churn.
+## Key Insights, Impact & Actions
 
-## 🤖 Model
+1. High Churn in Month-to-Month Contracts
+Customers with month-to-month contracts show significantly higher churn rates.
+👉 Impact: High risk of losing low-commitment customers, leading to unstable revenue
+👉 Action: Encourage long-term contracts through discounts or bundled offers
+
+2. Long-Term Contracts Reduce Churn
+Customers with long-term contracts have significantly lower churn rates.
+👉 Impact: More stable and predictable revenue stream
+👉 Action: Promote yearly or multi-year subscription plans
+
+3. Higher Churn in Fiber Internet Users
+Fiber internet users tend to churn more compared to other service types.
+👉 Impact: Possible dissatisfaction or pricing sensitivity
+👉 Action: Improve service quality or review pricing strategy
+
+4. Low Tenure Customers Are More Likely to Churn
+New customers are more likely to leave early.
+👉 Impact: Inefficient customer acquisition cost
+👉 Action: Improve onboarding experience and early-stage engagement
+
+## Model
 Logistic Regression  
 ROC-AUC: 0.83  
 Recall (optimized threshold): 76%
 
-## 💡 Business Recommendations
-- Promote long-term contracts.
-- Target fiber and month-to-month customers with retention campaigns.
-- Focus on early-stage customer engagement.
+## Business Recommendations
+- Focus retention strategies on high-risk segments
+- Improve onboarding processes
+- Develop long-term engagement strategies
 
-## 📊 Key Visualizations
+## Tools & Skills (Araçlar ve Yetkinlikler)
+Python (Pandas, Scikit-learn)
+Data Analysis
+Machine Learning
+Feature Engineering
+
+## Key Visualizations
 
 ### Contract vs Churn
 ![Contract vs Churn](images/contract_vs_churn.png)
